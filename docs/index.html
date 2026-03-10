@@ -1,12 +1,84 @@
-<!-- index.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>My GitHub Pages Site</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Survivor Rules</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Courier New', Courier, monospace;
+      background: linear-gradient(180deg, #0d0d0d 0%, #1a1a1a 100%);
+      color: #e0e0e0;
+    }
+
+    /* Subtle noise texture with CSS */
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background-image: repeating-linear-gradient(
+        45deg,
+        rgba(255,255,255,0.02),
+        rgba(255,255,255,0.02) 1px,
+        transparent 1px,
+        transparent 4px
+      );
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      background-color: rgba(0, 0, 0, 0.75);
+      max-width: 800px;
+      margin: 50px auto;
+      padding: 30px;
+      border: 2px solid #555;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.7);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 20px;
+      color: #ff6b3c;
+      text-shadow: 2px 2px 5px black;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      margin: 15px 0;
+      font-size: 1.2em;
+      line-height: 1.5;
+      padding-left: 10px;
+      border-left: 3px solid #ff6b3c;
+    }
+
+    li span {
+      font-weight: bold;
+      color: #ff6b3c;
+    }
+  </style>
 </head>
 <body>
-  <h1>Welcome to My Site</h1>
-  <p>Pls work.</p>
+  <div class="container">
+    <h1>Survivor Code</h1>
+    <ul>
+      <li><span>Roleplay:</span> It's not against the rules, but this is not a roleplay server.</li>
+      <li><span>Exploting:</span> If you encounter a bug or an exploit, please report this via the discord. Abusing this will lead to a ban.</li>
+      <li><span>No Cheating:</span> You will be perma-banned.</li>
+      <li><span>Trade Fairly:</span> Barter and trade with honesty. Intentionally ripping people off will result in a ban.</li>
+      <li><span>Don't be a dick:</span> Be nice to each other.</li>
+    </ul>
+  </div>
 </body>
 </html>
